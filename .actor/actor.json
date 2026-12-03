@@ -1,0 +1,22 @@
+{
+  "actorSpecification": 1,
+  "name": "chotot-listing-scraper",
+  "title": "Chotot Vietnam Listing Scraper (Privacy-Safe)",
+  "description": "Scrape public listings from Chotot.com, Vietnam's largest classifieds site: real estate, rentals, cars, motorbikes, phones and electronics. Prices, categories and locations in clean JSON/CSV. Seller names, phone numbers and emails are removed.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "views": {
+        "overview": {
+          "title": "Listings",
+          "transformation": { "fields": ["title", "price", "priceText", "category", "region", "district", "sizeM2", "rooms", "postedAt", "url"] },
+          "display": { "component": "table" }
+        }
+      }
+    }
+  }
+}
