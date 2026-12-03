@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Chotot listings",
+  "properties": {
+    "listings": {
+      "type": "string",
+      "title": "Listings",
+      "description": "Scraped Chotot listings (contact details removed).",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}
